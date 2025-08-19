@@ -1,0 +1,270 @@
+.inventory-container {
+    max-width: 1800px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.inventory-container h1 {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.inventory-layout {
+    display: grid;
+    grid-template-columns: 450px 1fr; 
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.left-column {
+    position: sticky;
+    top: 2rem;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.card-header h2 {
+    margin: 0;
+}
+
+.batch-add-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    background-color: #e7f3ff;
+    color: #007bff;
+    border: 1px solid #b3d7ff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.batch-add-btn:hover {
+    background-color: #d0e7ff;
+}
+
+.product-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.product-form textarea,
+.product-form button {
+    grid-column: 1 / -1;
+}
+
+.product-form input,
+.product-form select,
+.product-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.product-form button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 0.8rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.product-form button:hover {
+    background-color: #218838;
+}
+
+.form-grid-full {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 1rem;
+}
+
+.form-grid-full > button {
+    flex-grow: 1;
+}
+
+.table-wrapper {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.inventory-table th,
+.inventory-table td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.inventory-table th {
+    font-weight: 600;
+    background-color: #f9fafb;
+}
+
+.actions button {
+    margin-right: 5px;
+    padding: 0.3rem 0.6rem;
+    border: 1px solid #ccc;
+    background: #f0f0f0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 4px;
+}
+
+.actions button:hover { background-color: #e0e0e0; }
+.actions button.edit { background-color: #fff3cd; color: #856404; border-color: #ffeeba; }
+.actions button.edit:hover { background-color: #ffeeba; }
+.actions button.delete { background-color: #fce8e9; color: #dc3545; border-color: #f5c6cb; }
+.actions button.delete:hover { background-color: #f8d7da; }
+
+
+.search-container {
+    margin-bottom: 1.5rem;
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.notes-cell {
+    max-width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.notes-cell:hover {
+    white-space: normal;
+    overflow: visible;
+}
+
+
+.inventory-container { max-width: 95%; margin: 2rem auto; padding: 1rem; }
+.inventory-container h1 { margin-bottom: 2rem; text-align: center; }
+.inventory-layout { display: grid; grid-template-columns: 450px 1fr; gap: 2rem; align-items: flex-start; }
+.left-column { position: sticky; top: 2rem; }
+.right-column { display: flex; flex-direction: column; gap: 2rem; }
+.card { background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); padding: 1.5rem; }
+.card h2 { margin-top: 0; }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.card-header h2 { margin: 0; }
+.batch-add-btn { /*...*/ }
+.product-form { /*...*/ }
+.search-container { margin-bottom: 1.5rem; }
+.search-input { width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; box-sizing: border-box; }
+
+.table-wrapper { width: 100%; overflow-x: auto; }
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse; 
+    font-size: 0.95rem;
+}
+
+.inventory-table thead th {
+    background-color: #f8f9fa; 
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600; 
+    color: #495057;
+    border-bottom: 2px solid #dee2e6;
+}
+
+
+.inventory-table tbody td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e9ecef; 
+    color: #212529;
+    vertical-align: middle; 
+}
+
+
+.inventory-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.inventory-table tbody tr:hover {
+    background-color: #e9ecef;
+    cursor: pointer;
+}
+
+.status-badge, .type-badge {
+    padding: 4px 10px;
+    border-radius: 12px; 
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.status-en-almacén { background-color: #d4edda; color: #155724; }
+.status-asignado { background-color: #fff3cd; color: #856404; }
+.status-en-reparación { background-color: #d1ecf1; color: #0c5460; }
+.status-de-baja { background-color: #f8d7da; color: #721c24; }
+
+.type-alta, .type-entrada-de-stock { background-color: #cce5ff; color: #004085; }
+.type-actualización, .type-edición { background-color: #e2e3e5; color: #383d41; }
+.type-baja-definitiva, .type-salida-de-stock { background-color: #f5c6cb; color: #721c24; }
+
+.notes-cell { /*...*/ }
+.actions button { /*...*/ }
+
+
+.status-badge, .type-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.type-alta, .type-entrada-de-stock, .type-ingreso-de-lote { 
+    background-color: #cce5ff; 
+    color: #004085; 
+}
+.type-actualización, .type-edición { 
+    background-color: #e2e3e5; 
+    color: #383d41; 
+}
+.type-baja-definitiva, .type-salida-de-stock { 
+    background-color: #f5c6cb; 
+    color: #721c24; 
+}

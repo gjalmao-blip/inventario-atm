@@ -1,0 +1,63 @@
+.admin-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.admin-container h1 {
+    margin-top: 0;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+
+.user-table th, .user-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.user-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.user-table select {
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+.user-table select:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+}
+
+.approve-btn {
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    background-color: #28a745;
+    font-weight: bold;
+}
+
+.status-badge.status-pendiente { background-color: #fff3cd; color: #856404; }
+.status-badge.status-aprobado { background-color: #d4edda; color: #155724; }
+
+.admin-container { max-width: 900px; margin: 2rem auto; padding: 2rem; background: white; border-radius: 8px; }
+.user-table { width: 100%; }
+.user-table select { padding: 0.5rem; border-radius: 4px; border: 1px solid #ccc; }
+.approve-btn, .pending-btn { border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; color: white; }
+.approve-btn { background-color: #28a745; }
+.pending-btn { background-color: #ffc107; color: #212529; }
+.status-pendiente { background-color: #fff3cd; color: #856404; }
+.status-aprobado { background-color: #d4edda; color: #155724; }
